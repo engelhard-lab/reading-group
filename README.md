@@ -12,7 +12,6 @@ To understand and develop AI methods for longitudinal multi-modal data and clini
 
 Date | Paper | Reading Group Presenter
 --- | --- | ---
-Nov 6, 2026 | [Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning](https://arxiv.org/abs/2408.10075) | Yuankang Zhao
 Nov 13, 2026 | [Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing](https://arxiv.org/abs/2610.22196) | Fengnan Li
 Nov 20, 2026 | NA | NO MEETING
 Nov 27, 2026 | NA | NO MEETING
@@ -22,6 +21,7 @@ Dec 4, 2026 | TBD | Yuqi Li
 
 Date | Paper | Presenter | Slides
 --- | --- | --- | ---
+Nov 6, 2026 | [Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning](https://arxiv.org/abs/2408.10075) | Yuankang Zhao | [Poddar NeurIPS 2024](presentations/poddar_neurips_2024.pdf)
 Oct 30, 2026 | [Is In-Context Learning in LLMs Bayesian? A Martingale Perspective](https://arxiv.org/pdf/2406.00793) | Qin Weng | [Falck ICML 2024](presentations/falck_icml_2024.pdf)
 Oct 23, 2026 | [Adaptive Hopfield Network: Rethinking Similarities in Associative Memory](https://openreview.net/pdf?id=HKSp4U69dy) | Finn Guo | [Wang ICLR 2026](presentations/wang_iclr_2026.pdf)
 Oct 16, 2026 | [Evaluating Treatment Prioritization Rules via Rank-Weighted Average Treatment Effects](https://pmc.ncbi.nlm.nih.gov/articles/PMC12002561/) | Yuqi Li | [Yadlowsky JASA 2026](presentations/yadlowsky_jasa_2026.pdf)
