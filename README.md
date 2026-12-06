@@ -10,17 +10,32 @@ To understand and develop AI methods for longitudinal multi-modal data and clini
 
 ## Upcoming Presentations
 
+We will resume in January 2027.
+
 Date | Paper | Reading Group Presenter
 --- | --- | ---
-Nov 13, 2026 | [Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing](https://arxiv.org/abs/2610.22196) | Fengnan Li
-Nov 20, 2026 | NA | NO MEETING
-Nov 27, 2026 | NA | NO MEETING
-Dec 4, 2026 | TBD | Yuqi Li
+Jan 8, 2027 | TBD | Yuqi Li
+Jan 15, 2027 | TBD | Liwen Sun
+Jan 22, 2027 | TBD | Finn Guo
+Jan 29, 2027 | TBD | Yuankang Zhao
+Feb 5, 2027 | TBD | Qin Weng
+Feb 12, 2027 | TBD | Fengnan Li
+Feb 19, 2027 | TBD | Jay Ding
+Feb 26, 2027 | TBD | Pengxi Liu
+Mar 5, 2027 | TBD | Yuqi Li
+Mar 12, 2027 | NA | SPRING BREAK
+Mar 19, 2027 | TBD | Liwen Sun
+Mar 26, 2027 | NA | NO MEETING
+Apr 2, 2027 | NA | NO MEETING
+Apr 9, 2027 | TBD | Finn Guo
+Apr 16, 2027 | TBD | Yuankang Zhao
+Apr 23, 2027 | TBD | Qin Weng
 
 ## Past Reading Group Presentations
 
 Date | Paper | Presenter | Slides
 --- | --- | --- | ---
+Dec 4, 2026 | [Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing](https://arxiv.org/abs/2610.22196) | Fengnan Li | [Fei arXiv 2026](presentations/fei_arxiv_2026.pdf)
 Nov 6, 2026 | [Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning](https://arxiv.org/abs/2408.10075) | Yuankang Zhao | [Poddar NeurIPS 2024](presentations/poddar_neurips_2024.pdf)
 Oct 30, 2026 | [Is In-Context Learning in LLMs Bayesian? A Martingale Perspective](https://arxiv.org/pdf/2406.00793) | Qin Weng | [Falck ICML 2024](presentations/falck_icml_2024.pdf)
 Oct 23, 2026 | [Adaptive Hopfield Network: Rethinking Similarities in Associative Memory](https://openreview.net/pdf?id=HKSp4U69dy) | Finn Guo | [Wang ICLR 2026](presentations/wang_iclr_2026.pdf)
