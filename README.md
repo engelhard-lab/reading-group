@@ -25,8 +25,8 @@ Feb 26, 2027 | TBD | Pengxi Liu
 Mar 5, 2027 | TBD | Yuqi Li
 Mar 12, 2027 | NA | SPRING BREAK
 Mar 19, 2027 | TBD | Liwen Sun
-Mar 26, 2027 | NA | NO MEETING
-Apr 2, 2027 | NA | NO MEETING
+Mar 26, 2027 | NA | NO MEETING (Matt travel)
+Apr 2, 2027 | NA | NO MEETING (Matt travel)
 Apr 9, 2027 | TBD | Finn Guo
 Apr 16, 2027 | TBD | Yuankang Zhao
 Apr 23, 2027 | TBD | Qin Weng
